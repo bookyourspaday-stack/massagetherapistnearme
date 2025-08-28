@@ -1,0 +1,40 @@
+
+:root{
+  --ink:#2e271c; --bg:#fffaf3; --accent:#2e7d6b; --accent2:#c27c3e; --soft:#ffe7c7;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:Manrope, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2,h3,h4{font-family:Fraunces, Georgia, serif;margin:0 0 10px}
+a{color:var(--accent)}
+.wrap{max-width:1100px;margin:0 auto;padding:22px}
+.hero{min-height:70vh;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;position:relative}
+.hero-overlay{background:rgba(255,255,255,.75);padding:24px;border-radius:16px;text-align:center;backdrop-filter:blur(3px);box-shadow:0 8px 28px rgba(0,0,0,.08)}
+.brand{font-size:44px;margin:0}
+.tag{font-size:20px;margin:8px 0 14px}
+.badge{display:inline-block;background:var(--soft);color:#6b4b22;padding:6px 10px;border-radius:999px;font-size:12px}
+.actions .btn{margin:0 6px}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:700}
+.btn.alt{background:var(--accent2)}
+.nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #f0e4d0;z-index:20}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between}
+.nav ul{display:flex;gap:14px;list-style:none;margin:0;padding:0}
+.section{padding:56px 0;border-bottom:1px solid #f2e6d4}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:#fff;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.06);padding:16px}
+.card img,.video{width:100%;border-radius:12px;margin-bottom:10px}
+.notice{background:#fff3e0;border-left:4px solid var(--accent2);padding:10px;border-radius:8px}
+.kicker{letter-spacing:.12em;text-transform:uppercase;color:#6b4b22;font-weight:700;font-size:12px}
+.areas-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.chips{color:#6b5a44}
+.row{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.field input,.field select{width:100%;padding:10px;border-radius:10px;border:1px solid #eadfcb;background:#fff}
+.field.full{grid-column:1/-1}
+.pay-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.pay-card{background:#fff;border:1px dashed #e0cfb2;border-radius:12px;padding:12px;text-align:center}
+.pay-card img{max-width:240px;margin:8px auto 0;display:block}
+.pay-actions .btn{margin-right:8px;margin-top:6px}
+.footer{background:#f6efe5}
+.footer .wrap{display:flex;align-items:center;justify-content:space-between}
+.muted{color:#746a5b;font-size:14px}
+.logo{font-weight:800}
